@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Forever Promise ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(135deg, #20000d, #650b29, #260014);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    text-align: center;
+}
+
+.container {
+    max-width: 750px;
+    width: 100%;
+    padding: 40px 25px;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 25px;
+    background: rgba(255,255,255,0.08);
+    box-shadow: 0 0 35px rgba(255, 80, 130, 0.25);
+}
+
+.heart {
+    font-size: 65px;
+    animation: beat 1.2s infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+h1 {
+    color: #ffb6c9;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #ffd6e2;
+    margin: 25px 0 15px;
+}
+
+.names {
+    font-size: 25px;
+    color: #ffd700;
+    margin-bottom: 25px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin: 15px 0;
+}
+
+.promise {
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.09);
+}
+
+button {
+    margin-top: 25px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff4d79, #ff9a9e);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff8da8;
+}
+
+#specialPromise {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255,255,255,0.12);
+    border-radius: 15px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 30px;
+    color: #ffd6e2;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.back:hover {
+    color: #ffd700;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heart">❤️</div>
+
+    <h1>My Forever Promise</h1>
+
+    <div class="names">
+        Vamsi ❤️ Bhulakshmi
+    </div>
+
+    <h2>Our New Beginning 💍</h2>
+
+    <p>
+        Whatever happened in the past, let's leave it behind.
+        Let's forget the pain, learn from our mistakes and start
+        a beautiful new life together.
+    </p>
+
+    <p>
+        Forget the Past. Start a New Life.
+        Build a Stronger Future Together. ❤️
+    </p>
+
+    <div class="promise">
+
+        <h2>A Promise to Our Families ❤️</h2>
+
+        <p>
+            Let's always remember our families. They have hopes
+            and dreams for us. Let's build a beautiful life
+            together, make them proud, and never give them a
+            reason to regret trusting us.
+        </p>
+
+        <p>
+            Let's fill their hearts with happiness through our
+            love, respect, understanding and success.
+        </p>
+
+        <p>
+            Whatever happened in the past, let's leave it behind.
+            From today, let's start a new life together and make
+            our families happy and proud of us. ❤️
+        </p>
+
+    </div>
+
+    <button onclick="showPromise()">
+        Read My Special Promise 💖
+    </button>
+
+    <div id="specialPromise">
+
+        <h2>My Promise to You ❤️</h2>
+
+        <p>
+            I promise to stand beside you in every situation.
+            I will respect you, understand you, support your
+            dreams and protect our relationship.
+        </p>
+
+        <p>
+            We may face difficult days, but I never want us
+            to give up on each other. Let's grow together,
+            laugh together and build a happy family.
+        </p>
+
+        <p>
+            You are my today, my tomorrow and my forever. ❤️
+        </p>
+
+        <h2>Forever Yours,</h2>
+        <p>Vamsi ❤️</p>
+
+    </div>
+
+    <a class="back" href="index.html">
+        ← Back to Our Memories ❤️
+    </a>
+
+</div>
+
+<script>
+function showPromise() {
+    document.getElementById("specialPromise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
