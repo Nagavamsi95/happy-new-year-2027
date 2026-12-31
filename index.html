@@ -1,0 +1,205 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vamsi ❤️ Bhulakshmi | Forever Together</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: white;
+    text-align: center;
+    background: linear-gradient(135deg, #240014, #65002f, #180019);
+    overflow-x: hidden;
+}
+
+header {
+    padding: 75px 15px 35px;
+}
+
+h1 {
+    font-size: clamp(38px, 8vw, 65px);
+    color: #ffb6ce;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #ffd6a5;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.heart {
+    font-size: 65px;
+    animation: heartbeat 1.5s infinite;
+    margin: 25px;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.2); }
+}
+
+.section {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 35px 25px;
+    width: 92%;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,190,210,0.3);
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    border: 3px solid #ffb6ce;
+}
+
+button {
+    padding: 16px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #ff6f9f;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+button:hover {
+    background: #ff347d;
+}
+
+#surprise {
+    display: none;
+    margin-top: 25px;
+    color: #ffd6a5;
+    font-size: 22px;
+    line-height: 1.8;
+}
+
+footer {
+    padding: 40px 15px;
+    color: #ffb6ce;
+}
+
+@media(min-width:650px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .gallery img:first-child {
+        grid-column: 1 / -1;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>✨ HAPPY NEW YEAR 2027 ✨</h2>
+    <h1>Vamsi ❤️ Bhulakshmi</h1>
+    <p>A New Beginning • A Stronger Bond • Forever Together</p>
+    <div class="heart">❤️</div>
+</header>
+
+<div class="section">
+    <h2>🌹 Forget the Past. Start a New Life. 🌹</h2>
+
+    <p>
+    My Dear Bhulakshmi ❤️
+    <br><br>
+    Whatever happened in the past, let's leave it behind.
+    Let's forget the pain, learn from our mistakes and
+    start a beautiful new life together.
+    <br><br>
+    A new year means new dreams, new hopes and new beginnings.
+    <br><br>
+    I don't want us to carry yesterday's problems into tomorrow.
+    I want us to understand each other, trust each other
+    and become stronger together.
+    <br><br>
+    We may face many challenges in the future,
+    but let's never forget that we are a team.
+    <br><br>
+    Let's build our dreams, create beautiful memories
+    and make our future full of happiness.
+    <br><br>
+    I don't promise a perfect life,
+    but I promise to stand beside you through every season of life.
+    </p>
+</div>
+
+<div class="section">
+    <h2>📸 Our Beautiful Memories ❤️</h2>
+
+    <p>Every picture tells a beautiful story of us.</p>
+
+    <div class="gallery">
+        <img src="photo1.jpg" alt="Our memory 1">
+        <img src="photo2.jpg" alt="Our memory 2">
+        <img src="photo3.jpg" alt="Our memory 3">
+    </div>
+</div>
+
+<div class="section">
+    <h2>💍 Our Forever Promise</h2>
+
+    <p>
+    Our past is a lesson.<br>
+    Our present is a gift.<br>
+    Our future is our dream.
+    </p>
+
+    <button onclick="showPromise()">
+        Open My Promise ❤️
+    </button>
+
+    <div id="surprise">
+        Whatever tomorrow brings,<br>
+        I choose you, Bhulakshmi.<br>
+        Let's hold hands, stay strong<br>
+        and build our beautiful future together. ❤️
+        <br><br>
+        Forever yours,<br>
+        Vamsi ❤️
+    </div>
+</div>
+
+<footer>
+    Made with ❤️ by Vamsi<br>
+    For My Forever Love, Bhulakshmi<br>
+    Happy New Year 2027 ✨
+</footer>
+
+<script>
+function showPromise() {
+    document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+</body>
+</html>
+```
